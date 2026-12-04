@@ -1,1 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
 
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Interactive Photo Gallery</title>
+  <link rel="stylesheet" href="css/gallery.css">
+  <script src="js/gallery.js"></script>
+</head>
+
+<body onload="addTabFocus()">
+  <header>
+    <h1>Goodra Evolution Interactive Gallery</h1>
+  </header>
+
+  <main>
+    <div id="image">
+      Hover over an image below to display here.
+    </div>
+
+    <div class="gallery-container">
+      <img class="preview"
+        src="../CSS-week4-Final/images/images7.jpg"
+        alt="Goomy, a small purple slime-like Dragon Pokémon with green spots"
+        onmouseover="upDate(this)"
+        onmouseleave="unDo()"
+        onfocus="upDate(this)"
+        onblur="unDo()">
+
+      <img class="preview"
+        src="../CSS-week4-Final/images/images6.jpg"
+        alt="Sliggoo, the purple snail-like middle evolution of Goomy"
+        onmouseover="upDate(this)"
+        onmouseleave="unDo()"
+        onfocus="upDate(this)"
+        onblur="unDo()">
+
+      <img class="preview"
+        src="../CSS-week4-Final/images/images2.jpg"
+        alt="Hisuian Sliggoo carrying a heavy metallic grey spiral shell"
+        onmouseover="upDate(this)"
+        onmouseleave="unDo()"
+        onfocus="upDate(this)"
+        onblur="unDo()">
+
+      <img class="preview"
+        src="../CSS-week4-Final/images/images1.jpg"
+        alt="Standard Kalosian Goodra standing in a friendly pose"
+        onmouseover="upDate(this)"
+        onmouseleave="unDo()"
+        onfocus="upDate(this)"
+        onblur="unDo()">
+
+      <img class="preview"
+        src="../CSS-week4-Final/images/images3.jpg"
+        alt="Shiny Goodra featuring golden yellow skin and pastel purple accents"
+        onmouseover="upDate(this)"
+        onmouseleave="unDo()"
+        onfocus="upDate(this)"
+        onblur="unDo()">
+
+      <img class="preview"
+        src="../CSS-week4-Final/images/images4.jpg"
+        alt="Hisuian Goodra resting beside its large metallic silver shell"
+        onmouseover="upDate(this)"
+        onmouseleave="unDo()"
+        onfocus="upDate(this)"
+        onblur="unDo()">
+    </div>
+  </main>
+</body>
+
+</html>
