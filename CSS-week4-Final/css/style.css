@@ -1,1 +1,151 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f7f5;
+  color: #1b2620;
+}
 
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+.skip-link:focus {
+  position: fixed;
+  left: 16px;
+  top: 16px;
+  width: auto;
+  height: auto;
+  overflow: visible;
+  background-color: #ffdd00;
+  color: #081c15;
+  padding: 10px 18px;
+  border: 2px solid #081c15;
+  border-radius: 6px;
+  font-weight: bold;
+  text-decoration: none;
+  z-index: 1000;
+}
+
+header {
+  background-color: #1b4332;
+  color: #ffffff;
+  padding: 24px 16px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 16px 0 0 0;
+  font-family: Georgia, 'Times New Roman', serif;
+  font-size: 2rem;
+}
+
+nav {
+  background-color: #081c15;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+nav ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  display: inline-block;
+  background-color: #2d6a4f;
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 6px;
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+}
+
+nav a:hover {
+  background-color: #ffdd00;
+  color: #081c15;
+  transform: translateY(-2px);
+}
+
+main {
+  max-width: 1000px;
+  margin: 24px auto;
+  padding: 24px;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+main a {
+  color: #1b4332;
+  font-weight: 600;
+}
+
+img {
+  border: 3px solid #2d6a4f;
+  padding: 6px;
+  border-radius: 14px;
+  background-color: #ffffff;
+  box-sizing: border-box;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+img:hover {
+  transform: scale(1.04);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.22);
+  border-color: #d97706;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  align-items: center;
+  margin-top: 20px;
+}
+
+.grid img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 24px;
+  margin-top: 20px;
+}
+
+.flex img {
+  width: 280px;
+  height: 220px;
+  object-fit: cover;
+}
+
+.flex img:nth-child(even) {
+  border-radius: 48px 10px 48px 10px;
+  border-color: #b45309;
+}
+
+footer {
+  background-color: #1b4332;
+  color: #ffffff;
+  text-align: center;
+  padding: 16px;
+  margin-top: 32px;
+}
