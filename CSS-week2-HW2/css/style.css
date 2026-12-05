@@ -1,56 +1,112 @@
+/* Liên kết Skip to Main Content */
+.skip-link {
+  position: absolute;
+  top: -100px;
+  left: 10px;
+  background-color: #0b2545;
+  color: #ffffff;
+  padding: 8px 14px;
+  text-decoration: none;
+  font-weight: bold;
+  z-index: 100;
+}
+
+.skip-link:focus {
+  top: 10px;
+}
+
 body {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  font-size: 110%;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 115%;
+  background-color: #ffffff;
+  color: #1a1a1a;
+  margin: 0;
+  padding: 0;
 }
+
 header {
-  background-color: #1b4332;
+  background-color: #e8eef5;
+  padding: 15px;
 }
+
+/* Nhận xét (comment out) kiểu dáng cũ của phần tử li theo yêu cầu đề bài */
+/* li {
+  display: inline-block;
+  width: 25%;
+} */
+
+/* Thay đổi nav thành inline-block và chiều rộng khoảng 80% */
 nav {
-  background-color: #d8f3dc;
   display: inline-block;
   width: 80%;
 }
-nav a {
-  color: #081c15;
+
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: space-around;
 }
+
+nav a {
+  color: #0b2545;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* Bộ chọn hậu duệ: chỉ tạo kiểu cho ảnh trong nav có chiều rộng 10% */
 nav img {
   width: 10%;
-  position: relative;
-  top: 20px;
-}
-main {
-  background-color: #f8f9fa;
-  font-size: 18px;
-  color: #212529;
-}
-footer {
-  background-color: #1b4332;
-  color: #ffffff;
-}
-footer a {
-  color: #ffdd00;
+  vertical-align: middle;
 }
 
 h1 {
   text-align: center;
-  font-family: Georgia, 'Times New Roman', serif;
-  color: #ffffff;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #0b2545;
 }
+
+main {
+  background-color: #f8fafc;
+  font-size: 105%;
+  padding: 20px;
+}
+
 p {
   line-height: 1.6;
 }
+
+/* Lớp .grid: đầy đủ display, grid-template-columns (40% 40%), justify-content, align-items, row-gap */
 .grid {
   display: grid;
   grid-template-columns: 40% 40%;
-  justify-content: space-around;
-  align-items: center;
+  justify-content: space-between;
+  align-items: start;
   row-gap: 20px;
 }
+
+/* Bộ chọn hậu duệ: chỉ ảnh bên trong .grid mới có chiều rộng 100% */
 .grid img {
   width: 100%;
+  height: auto;
 }
+
+/* Lớp .flex: đầy đủ cả 3 thuộc tính display, flex-wrap và justify-content */
 .flex {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-around;
+}
+
+footer {
+  background-color: #e8eef5;
+  color: #1a1a1a;
+  padding: 15px;
+  text-align: center;
+}
+
+footer a {
+  color: #0b2545;
+  font-weight: bold;
 }
